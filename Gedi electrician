@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="am">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>SIGN Engineering - Gedi Electrician Addis Ababa</title>
+    <meta name="description" content="SIGN Engineering provides professional electrical installation and smart solutions in Addis Ababa. Lead by Gedi Electrician.">
+    <meta name="keywords" content="Electrician, Addis Ababa, SIGN Engineering, Gedi, Electrical Installation, Smart Installation, Ethiopia, ኢሌክትሪክ ባለሙያ">
+
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --accent: #f39c12;
+            --cream: #FFFDD0;
+            --light: #f8f9fa;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: var(--light);
+            color: #333;
+            scroll-behavior: smooth;
+        }
+
+        /* Language Bar */
+        .top-nav {
+            background: var(--primary);
+            padding: 10px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .lang-select select {
+            background: white;
+            border: none;
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        /* Header */
+        header {
+            background: white;
+            text-align: center;
+            padding: 60px 20px;
+            position: relative;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+        }
+
+        .logo-main {
+            font-size: clamp(2rem, 7vw, 4rem);
+            font-weight: 900;
+            color: #5d4037;
+            text-shadow: 2px 2px 0px var(--cream);
+            margin: 0;
+            letter-spacing: -1px;
+        }
+
+        .slogan {
+            font-weight: bold;
+            color: var(--accent);
+            letter-spacing: 1.5px;
+            margin-top: 10px;
+            text-transform: uppercase;
+        }
+
+        /* Navigation Buttons */
+        .nav-menu {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        .btn {
+            padding: 12px 25px;
+            background: var(--primary);
+            color: white;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: var(--accent);
+            transform: translateY(-3px);
+        }
+
+        /* Form Section */
+        .form-container {
+            max-width: 500px;
+            margin: 50px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .form-container input, .form-container textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            box-sizing: border-box;
+        }
+
+        /* Media Gallery */
+        .gallery {
+            padding: 50px 5%;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            text-align: center;
+            transition: 0.4s;
+            border-bottom: 5px solid var(--accent);
+        }
+
+        .card:hover { transform: scale(1.05); }
+
+        /* Modal */
+        #payModal {
+            display: none;
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(0,0,0,0.85);
+            z-index: 1000;
+        }
+
+        .modal-content {
+            background: white;
+            width: 90%;
+            max-width: 400px;
+            margin: 80px auto;
+            padding: 25px;
+            border-radius: 15px;
+            text-align: center;
+        }
+
+        .pay-option {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 8px;
+            font-weight: bold;
+            text-decoration: none;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="top-nav">
+        <div style="color: white; font-weight: bold;">SIGN Engineering</div>
+        <div class="lang-select">
+            <select>
+                <option>አማርኛ</option>
+                <option>English</option>
+                <option>Afaan Oromoo</option>
+                <option>ትግርኛ</option>
+            </select>
+        </div>
+    </div>
+
+    <header>
+        <h1 class="logo-main">SIGN ENGINEERING</h1>
+        <div class="slogan">Smart Installation Guaranteed Network</div>
+        <p style="font-size: 1.3rem; color: var(--primary); font-weight: bold;">Gedi Electrician</p>
+
+        <div class="nav-menu">
+            <a href="#gallery" class="btn">ጋለሪ</a>
+            <a href="https://t.me/signE700" target="_blank" class="btn">ሶሻል ሚዲያ</a>
+            <a href="#shop" class="btn">ዋጋ ለማወቅ / ይግዙ</a>
+            <a href="#contact" class="btn">መረጃ መላኪያ</a>
+        </div>
+    </header>
+
+    <div id="gallery" class="gallery">
+        <div class="card"><h3>የአኒሜሽን ስራዎች</h3><p>እዚህ ጋር ቪዲዮዎችን ይጫኑ</p></div>
+        <div class="card"><h3>የተጠናቀቁ ቤቶች</h3><p>የፎቶ ማሳያ</p></div>
+    </div>
+
+    <section id="contact" class="form-container">
+        <h2 style="text-align: center;">ቦት - መረጃዎን ያስገቡ</h2>
+        <form id="tgForm">
+            <input type="text" id="name" placeholder="ሙሉ ስም" required>
+            <input type="tel" id="phone" placeholder="ስልክ ቁጥር" required>
+            <input type="text" id="job" placeholder="ስለ ስራዎ መረጃ">
+            <textarea id="message" rows="4" placeholder="መልዕክት..."></textarea>
+            <button type="submit" class="btn" style="width: 100%;">መረጃውን ላክ</button>
+        </form>
+    </section>
+
+    <section id="shop" style="padding: 50px 5%; text-align: center;">
+        <h2>የእቃዎች መሸጫ</h2>
+        <div class="gallery">
+            <div class="card">
+                <h3>Circuit Breaker</h3>
+                <p>ዋጋ: 550 ብር</p>
+                <button class="btn" onclick="showPay()">ግዛ</button>
+            </div>
+            <div class="card">
+                <h3>Electric Cable</h3>
+                <p>ዋጋ: 1300 ብር</p>
+                <button class="btn" onclick="showPay()">ግዛ</button>
+            </div>
+        </div>
+    </section>
+
+    <div id="payModal">
+        <div class="modal-content">
+            <h3>የክፍያ አማራጭ</h3>
+            <a href="#" class="pay-option" style="background: #00adef;">Telebirr</a>
+            <a href="#" class="pay-option" style="background: #5b2d82;">CBE (ንግድ ባንክ)</a>
+            <a href="#" class="pay-option" style="background: #ce9c2d;">Bank of Abyssinia</a>
+            <button onclick="hidePay()" style="margin-top: 15px; color: red; border: none; background: none; cursor: pointer;">ዝጋ</button>
+        </div>
+    </div>
+
+    <script>
+        // ማሳሰቢያ፡ እዚህ ጋር ያንተን Token እና ID አስገባ
+        const BOT_TOKEN = 'YOUR_BOT_TOKEN'; 
+        const CH
